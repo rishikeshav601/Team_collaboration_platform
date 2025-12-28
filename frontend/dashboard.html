@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Team_collaboration_platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="protectPage()">
+
+  <div class="container dashboard">
+    <h2>Dashboard</h2>
+
+    <div>
+      <button onclick="window.location.href='projects.html'">
+        Projects
+      </button>
+      <button onclick="logout()">Logout</button>
+    </div>
+
+    <h3>Change Password</h3>
+
+    <input id="oldPassword" type="password" placeholder="Old Password">
+    <input id="newPassword" type="password" placeholder="New Password">
+
+    <button onclick="changePassword()">Change Password</button>
+
+    <p id="message"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

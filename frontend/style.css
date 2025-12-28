@@ -1,0 +1,192 @@
+/* =========================
+   GLOBAL
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px; /* ✅ mobile padding */
+}
+
+/* =========================
+   CARD CONTAINER
+========================= */
+.container {
+  background: #ffffff;
+  padding: 25px;
+  width: 100%;
+  max-width: 420px; /* ✅ responsive width */
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* =========================
+   INPUTS
+========================= */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #667eea;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #5a67d8;
+}
+
+button.delete {
+  background: #e53e3e;
+}
+
+button.delete:hover {
+  background: #c53030;
+}
+
+/* =========================
+   LINKS & MESSAGE
+========================= */
+a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+#message {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #e53e3e;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+.dashboard {
+  max-width: 700px;
+}
+
+.dashboard > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.dashboard button {
+  width: auto;
+  padding: 10px 16px;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+.project-list {
+  margin-top: 20px;
+}
+
+.project-card {
+  background: #f9f9f9;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.project-card h3 {
+  margin: 0 0 6px;
+}
+
+.project-card p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.project-actions {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-actions button {
+  width: auto;
+  padding: 8px 12px;
+}
+
+/* =========================
+   MOBILE OPTIMIZATION
+========================= */
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  input {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 14px;
+  }
+
+  .dashboard {
+    max-width: 100%;
+  }
+
+  .project-card {
+    padding: 12px;
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (min-width: 481px) and (max-width: 768px) {
+  .container {
+    max-width: 90%;
+  }
+}
